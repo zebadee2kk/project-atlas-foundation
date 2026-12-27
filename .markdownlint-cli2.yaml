@@ -1,0 +1,15 @@
+# Read by the markdown-lint job in .github/workflows/docs-ci.yml.
+config:
+  # Paragraphs are written as one long line each.
+  MD013: false
+  # Tables may be spaced in either style.
+  MD060: false
+  # One item number can run on across several headings, as in LAUNCH_READINESS_AUDIT.md.
+  MD029: false
+  # A bold line can state a result, as in docs/scoring-example.md.
+  MD036: false
+ignores:
+  # The standard licence text has no heading.
+  - LICENCE.md
+  # A pull request template should not start with a page title.
+  - .github/PULL_REQUEST_TEMPLATE/**

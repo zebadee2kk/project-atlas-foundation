@@ -88,7 +88,7 @@ OWL (running on Hermes Agent) spent the day setting up a multi-agent coding team
 
 ## Memory system architecture
 
-```
+```text
 Ollama on Mac (0.0.0.0:11434)
     ↓
 Mem0 plugin (embed + LLM) → Qdrant (127.0.0.1:6333)
@@ -101,6 +101,7 @@ Postgres + Redis
 **Failure docs:** `hermes-mgmt/docs/memory-system-failure-modes.md`
 
 **If memory breaks:**
+
 1. Check Ollama is running on Mac: `ssh rham-admin@mac-ai-server "ollama ps"`
 2. Check Ollama binds `0.0.0.0`: `curl http://100.120.253.20:11434/api/tags`
 3. Check Letta provider: `curl http://localhost:8283/v1/health`
@@ -123,7 +124,8 @@ Postgres + Redis
 The Architect agent (deepseek-r1:8b) scored 5 proposals as a calibration batch. The remaining 5 unscored proposals (#3-#7) need scoring using the same impact scoring model.
 
 **Prompt to use:**
-```
+
+```text
 Read docs/impact-scoring.md and docs/seed-proposal-scores.md to understand the scoring model and calibration. Then score the following proposals using the same criteria:
 
 - Issue #3: Open Privacy Redaction Gateway

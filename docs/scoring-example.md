@@ -22,13 +22,13 @@ Proposal: deploy low-cost, open-source air quality monitors in schools located i
 
 Using the draft formula:
 
-```
+```text
 Priority = Human benefit + Urgency + Feasibility + Reusability + Neglectedness + Contributor fit − Safety risk penalty
 ```
 
 The Safety risk penalty is derived from the Safety score, where a score of 5 represents no safety concern. With a Safety score of **4**, the risk penalty is **1**.
 
-```
+```text
 Priority = 4 + 4 + 3 + 5 + 4 + 3 − 1 = 22
 ```
 
@@ -36,6 +36,6 @@ Priority = 4 + 4 + 3 + 5 + 4 + 3 − 1 = 22
 
 **Interpretation: moderate-to-high priority.**
 
-This proposal justifies forward movement. Its strengths are clear public benefit, strong reusability, and genuine market/project neglectedness. The main constraints are moderate feasibility (mostly institutional, not technical) and limited contributor fit in hardware and education-sector outreach. 
+This proposal justifies forward movement. Its strengths are clear public benefit, strong reusability, and genuine market/project neglectedness. The main constraints are moderate feasibility (mostly institutional, not technical) and limited contributor fit in hardware and education-sector outreach.
 
 A next step would be to recruit or partner with two contributors who have embedded electronics experience, and to map the procurement consent process in at least one target district before requesting a formal resource commitment.

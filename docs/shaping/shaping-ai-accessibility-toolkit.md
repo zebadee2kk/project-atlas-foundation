@@ -9,6 +9,7 @@
 ## Refined Scope
 
 ### In Scope
+
 Build an open toolkit that helps developers make AI-generated code accessible by default. The toolkit has three components:
 
 1. **Prompt Templates** — A collection of system and user prompt templates that instruct LLMs to generate accessible HTML, CSS, and JavaScript. Organized by component type (forms, navigation, tables, modals, etc.).
@@ -23,6 +24,7 @@ Build an open toolkit that helps developers make AI-generated code accessible by
 3. **CI/CD Integration Guide** — Step-by-step guide for integrating accessibility checks into common CI/CD pipelines (GitHub Actions, GitLab CI) using axe-core.
 
 ### Explicitly Out of Scope (v1)
+
 - Full WCAG compliance automation (impossible; ~70% of issues require human judgment)
 - React/Vue/Angular-specific linting (vanilla JS/HTML/CSS only for v1)
 - Screen reader testing automation
@@ -30,6 +32,7 @@ Build an open toolkit that helps developers make AI-generated code accessible by
 - Training materials (v2; partner with disability organizations)
 
 ### Success Metrics
+
 - ESLint plugin catches ≥80% of common accessibility failures in a test suite of AI-generated code
 - Prompt templates measurably improve accessibility scores (measured by axe-core) vs. baseline prompts
 - ≥5 projects adopt the toolkit within first 2 months
@@ -49,24 +52,28 @@ Build an open toolkit that helps developers make AI-generated code accessible by
 ## Suggested Approach
 
 ### Phase 1 — Research (Week 1-2)
+
 - Generate 50 code samples using popular AI coding tools (Copilot, Claude, GPT-4) for common UI patterns
 - Audit each sample with axe-core and manual review to build a failure taxonomy
 - Survey 5-10 accessibility experts on highest-impact automated checks
 - Draft prompt template strategy based on findings
 
 ### Phase 2 — Build (Week 3-5)
+
 - Develop ESLint plugin with 10-15 rules covering the most common failures
 - Write 10-15 prompt templates organized by component type
 - Create GitHub Actions workflow for CI/CD integration
 - Write comprehensive README with limitations section
 
 ### Phase 3 — Validate (Week 6-7)
+
 - Test ESLint plugin against the 50-sample dataset; measure precision/recall
 - A/B test prompt templates: generate code with and without templates, compare accessibility scores
 - Partner with 1-2 disability advocacy groups for review
 - Fix issues found during validation
 
 ### Phase 4 — Publish & Promote (Week 8)
+
 - Publish ESLint plugin to npm
 - Publish prompt templates as GitHub repository
 - Write announcement blog post targeting AI developer community
@@ -84,6 +91,7 @@ Build an open toolkit that helps developers make AI-generated code accessible by
 ---
 
 ## Risks
+
 | Risk | Mitigation |
 |------|------------|
 | False sense of security ("I ran the linter, so my app is accessible") | Prominent documentation stating ~30% automation ceiling; require manual audit disclaimer |
@@ -95,6 +103,7 @@ Build an open toolkit that helps developers make AI-generated code accessible by
 ---
 
 ## Related Documents
+
 - `docs/research-agent-workflow.md` — research phase process
 - `docs/seed-proposal-scores.md` — scoring details
 - `docs/safety-agent-checklist.md` — safety review checklist

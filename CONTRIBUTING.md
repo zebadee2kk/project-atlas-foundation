@@ -14,30 +14,35 @@ This project needs more than code. Useful contributions include research, writin
 ## Ways to Contribute
 
 ### Proposals & Research
+
 - **Submit a proposal:** Use the [proposal template](https://github.com/zebadee2kk/project-atlas-foundation/issues/new?template=proposal.yml) to suggest a new project
 - **Improve a proposal:** Add research, existing solutions, or risk analysis to an open proposal
 - **Score a proposal:** Use the [impact scoring guide](docs/impact-scoring.md) to help prioritise work
 - **Safety review:** Apply the [safety checklist](docs/safety-agent-checklist.md) to evaluate risks
 
 ### Documentation
+
 - Fix typos, broken links, or unclear explanations
 - Write how-to guides for common tasks
 - Translate documentation into other languages
 - Improve the [operating model](docs/operating-model.md) based on experience
 
 ### Code & Technical
+
 - Build prototypes, tools, or automations
 - Review pull requests
 - Write tests and CI configurations
 - Improve the [landing page](website/index.html)
 
 ### Community
+
 - Welcome new contributors
 - Help moderate discussions
 - Organise events or working groups
 - Recruit founding contributors
 
 ### Governance
+
 - Propose improvements to the [governance model](GOVERNANCE.md)
 - Participate in proposal promotion decisions
 - Help define the [naming process](docs/naming-process.md)
@@ -45,23 +50,27 @@ This project needs more than code. Useful contributions include research, writin
 ## Contribution Workflow
 
 ### For Documentation Changes
+
 1. Fork the repository (or branch if you have write access)
 2. Make your changes
 3. Open a pull request with a clear description
 4. At least one reviewer must approve before merge
 
 ### For Proposals
+
 1. Read [docs/proposer-quickstart.md](docs/proposer-quickstart.md)
 2. Score your idea using [docs/impact-scoring.md](docs/impact-scoring.md)
 3. Open an issue using the [proposal template](https://github.com/zebadee2kk/project-atlas-foundation/issues/new?template=proposal.yml)
 4. Engage with reviewers and iterate on your proposal
 
 ### For Tasks
+
 1. Find an open task or create one using the [task template](https://github.com/zebadee2kk/project-atlas-foundation/issues/new?template=task.yml)
 2. Comment on the issue to claim it (avoid duplicate work)
 3. Complete the work and open a PR or update the issue with your findings
 
 ### For Governance Changes
+
 1. Open an issue describing the proposed change
 2. Allow 7 days for community comment
 3. Require two maintainer approvals before merging
@@ -79,6 +88,7 @@ Project Atlas welcomes AI-assisted contributions. If you use AI tools:
 ## Pull Request Guidelines
 
 Every PR should include:
+
 - **Summary:** What changed and why
 - **Files modified:** List of changed files
 - **Risks:** Any backward-compatibility or safety concerns
@@ -87,6 +97,7 @@ Every PR should include:
 ## Proposal Quality Bar
 
 Good proposals should explain:
+
 - The problem and who is affected
 - Why now
 - Existing solutions and their limitations

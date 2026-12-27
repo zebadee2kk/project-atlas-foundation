@@ -9,6 +9,7 @@
 ## Refined Scope
 
 ### In Scope
+
 Build an opt-in GitHub Action that helps open-source maintainers triage incoming issues using semantic similarity and templated AI responses. The MVP focuses on three high-value features:
 
 1. **Duplicate issue grouping** — When a new issue is opened, compute semantic embeddings against existing open issues and suggest potential duplicates with a similarity score.
@@ -16,12 +17,14 @@ Build an opt-in GitHub Action that helps open-source maintainers triage incoming
 3. **Weekly triage report** — Generate a markdown summary of open issues grouped by category, highlighting stale items and unlabeled issues.
 
 ### Explicitly Out of Scope (v1)
+
 - Auto-closing issues
 - Auto-responses to users (too high risk for v1; deferred to v2)
 - Integration with non-GitHub platforms
 - Suggest assignees (requires contributor activity data not reliably available)
 
 ### Success Metrics
+
 - Reduce average triage time per issue by ≥50% for pilot projects
 - Achieve ≥80% precision on duplicate detection in pilot
 - Used by ≥3 open-source projects within first month
@@ -40,11 +43,13 @@ Build an opt-in GitHub Action that helps open-source maintainers triage incoming
 ## Suggested Approach
 
 ### Phase 1 — Research (Week 1-2)
+
 - Survey 10-15 open-source maintainers on triage pain points (use GitHub Discussions, Reddit r/opensource, Mastodon)
 - Collect a ground-truth dataset of 50+ duplicate issue pairs from popular repos (e.g., microsoft/vscode, python/cpython)
 - Benchmark 3 embedding models on the dataset for similarity recall
 
 ### Phase 2 — PoC (Week 3-4)
+
 - Build a GitHub Action that:
   - Triggers on `issues.opened` and `issues.edited`
   - Computes embedding for new issue title + body
@@ -53,12 +58,14 @@ Build an opt-in GitHub Action that helps open-source maintainers triage incoming
 - Test on 2-3 pilot repositories
 
 ### Phase 3 — Iterate (Week 5-6)
+
 - Add keyword-based baseline for comparison
 - Add high-impact classifier (regex + lightweight ML)
 - Generate weekly triage report as a GitHub issue
 - Gather feedback from pilot maintainers
 
 ### Phase 4 — Harden & Publish (Week 7-8)
+
 - Add comprehensive README and configuration guide
 - Add GitHub Marketplace listing
 - Write blog post for announcement
@@ -75,6 +82,7 @@ Build an opt-in GitHub Action that helps open-source maintainers triage incoming
 ---
 
 ## Risks
+
 | Risk | Mitigation |
 |------|------------|
 | AI misclassifies critical issues as duplicates | Threshold-based with manual override; never auto-close |
@@ -85,6 +93,7 @@ Build an opt-in GitHub Action that helps open-source maintainers triage incoming
 ---
 
 ## Related Documents
+
 - `docs/research-agent-workflow.md` — research phase process
 - `docs/seed-proposal-scores.md` — scoring details
 - `docs/safety-agent-checklist.md` — safety review checklist

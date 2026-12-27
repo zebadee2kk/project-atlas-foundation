@@ -18,6 +18,7 @@ Scored by the Architect agent (deepseek-r1:8b) using the impact scoring model fr
 | Climate Action Project Map (#8) | 5 | 4 | 2 | 3 | 1 | 1 | 0 | **16** | Reject |
 
 ## Notes
+
 - **AI Accessibility Toolkit** scores highest due to high human benefit and reusability
 - **Community Cyber Hygiene Scanner** has high urgency but needs scope shaping
 - **Climate Action Project Map** has high impact but low feasibility and contributor fit for a small community
@@ -27,6 +28,7 @@ Scored by the Architect agent (deepseek-r1:8b) using the impact scoring model fr
 ## New scores (Team B, 2026-06-21)
 
 ### #7 — Open-Source Issue Triage Assistant (Score: 22/30 — Accept)
+
 - **Human Benefit (4):** Directly helps open-source maintainers (large community), saves time on triage
 - **Urgency (3):** Problem is ongoing but not rapidly worsening
 - **Feasibility (4):** GitHub Action + embeddings approach is well-understood tech
@@ -36,6 +38,7 @@ Scored by the Architect agent (deepseek-r1:8b) using the impact scoring model fr
 - **Safety (0):** Low risk; auto-responses labeled as AI-assisted
 
 ### #4 — Public-Good Agent Template Library (Score: 22/30 — Accept)
+
 - **Human Benefit (4):** Reduces duplicated effort for nonprofits and agent builders
 - **Urgency (3):** Useful now but not time-critical
 - **Feasibility (4):** Markdown + JSON schema templates, low technical complexity
@@ -45,6 +48,7 @@ Scored by the Architect agent (deepseek-r1:8b) using the impact scoring model fr
 - **Safety (0):** Templates are advisory; misuse risk is low
 
 ### #3 — Open Privacy Redaction Gateway (Score: 19/30 — Notes shaping)
+
 - **Human Benefit (4):** Protects sensitive data for AI builders, small businesses, consultants
 - **Urgency (4):** AI adoption accelerating; data exposure incidents increasing
 - **Feasibility (3):** Proxy + regex + NER is proven but NER accuracy is challenging
@@ -54,6 +58,7 @@ Scored by the Architect agent (deepseek-r1:8b) using the impact scoring model fr
 - **Safety (-1):** Over/under-redaction risk; penalty applied — must include clear limitations documentation
 
 ### #5 — Small Charity Automation Kit (Score: 19/30 — Needs shaping)
+
 - **Human Benefit (4):** Frees charity workers from repetitive tasks; direct social impact
 - **Urgency (3):** Persistent problem but not worsening rapidly
 - **Feasibility (3):** n8n workflows are straightforward but charity partnerships slow deployment
@@ -63,6 +68,7 @@ Scored by the Architect agent (deepseek-r1:8b) using the impact scoring model fr
 - **Safety (0):** GDPR concerns manageable with proper data handling guide
 
 ### #6 — Elder Digital-Access Assistant (Score: 18/30 — Needs shaping)
+
 - **Human Benefit (5):** Directly addresses digital exclusion for vulnerable elderly population
 - **Urgency (4):** Digital-only services accelerating; exclusion worsening
 - **Feasibility (2):** Browser extension + user testing with elderly is complex; accessibility is hard
