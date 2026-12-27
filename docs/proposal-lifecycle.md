@@ -49,6 +49,7 @@ The proposal is declined, duplicated, out of scope, or no longer relevant. Close
 ## Promotion check
 
 Before promoting from `accepted` to `in-progress`, confirm:
+
 - Problem, beneficiaries, and proposed outcome are each stated plainly.
 - No unresolved high-severity safety or legal concern.
 - At least one maintainer or project lead has accepted ownership.

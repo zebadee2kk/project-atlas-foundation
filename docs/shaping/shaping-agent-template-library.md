@@ -9,9 +9,11 @@
 ## Refined Scope
 
 ### In Scope
+
 Create a curated, open library of agent templates specifically designed for public-good and coordination work. The library is format-agnostic (works with any LLM framework) and distributed as Markdown + JSON schemas in a GitHub repository.
 
 **MVP Template Collection (6 templates):**
+
 1. **Research Agent** — Literature review, competitive analysis, evidence synthesis
 2. **Documentation Agent** — README generation, decision logs, changelog drafting
 3. **Project Management Agent** — Task breakdown, milestone planning, status reporting
@@ -20,6 +22,7 @@ Create a curated, open library of agent templates specifically designed for publ
 6. **Operations Agent** — Issue triage, status reporting, contributor onboarding
 
 Each template includes:
+
 - System prompt (with placeholders for customization)
 - Input/output JSON schema
 - 2-3 example conversations
@@ -27,12 +30,14 @@ Each template includes:
 - Recommended model and temperature settings
 
 ### Explicitly Out of Scope (v1)
+
 - Executable code (Python/TypeScript implementations are v2)
 - Integration with specific agent frameworks (LangGraph, CrewAI, etc.)
 - Automated testing of templates (manual review only for v1)
 - Templates for commercial/marketing use cases
 
 ### Success Metrics
+
 - 6 templates published with complete documentation
 - ≥3 external contributors submit new templates within first month
 - Templates used in ≥2 real projects (including Project Atlas itself)
@@ -52,24 +57,28 @@ Each template includes:
 ## Suggested Approach
 
 ### Phase 1 — Research (Week 1-2)
+
 - Survey 10-15 people building agentic systems for public-good (nonprofits, civic tech, open-source)
 - Audit existing template collections (LangGraph, AutoGPT, blog posts) for gaps
 - Define the template schema (YAML frontmatter + Markdown body)
 - Draft review criteria for template quality
 
 ### Phase 2 — Authoring (Week 3-4)
+
 - Write 6 MVP templates following the schema
 - Each template reviewed by at least one domain expert
 - Create contribution guide and template submission template
 - Set up repository structure: `/templates/{category}/{template-name}/`
 
 ### Phase 3 — Community Review (Week 5-6)
+
 - Publish as a draft release on GitHub
 - Request feedback via GitHub Discussions
 - Run a "template jam" — invite community to submit templates
 - Iterate based on feedback
 
 ### Phase 4 — Publish & Promote (Week 7-8)
+
 - Publish v1.0 release
 - Write announcement blog post
 - Submit to relevant awesome-lists and directories
@@ -86,6 +95,7 @@ Each template includes:
 ---
 
 ## Risks
+
 | Risk | Mitigation |
 |------|------------|
 | Templates become outdated as models evolve | Version templates; include "last tested" date; community maintenance model |
@@ -96,6 +106,7 @@ Each template includes:
 ---
 
 ## Related Documents
+
 - `docs/research-agent-workflow.md` — research phase process
 - `docs/seed-proposal-scores.md` — scoring details
 - `docs/safety-agent-checklist.md` — safety review checklist
